@@ -14,7 +14,7 @@ export function PrivacyDialog({ open, onOpenChange }: { open: boolean; onOpenCha
             <p><b className="text-foreground">What is kept.</b> Nothing you type is saved on this site. The map lives only in this browser, and in map files you save yourself. To share the free allowance fairly, the site keeps a count of runs per visitor for one hour, under a scrambled code made from your internet address, never the address itself, and a total per engine for the day.</p>
             <p><b className="text-foreground">Your own key.</b> It stays in your browser, for this tab only unless you tick Remember. When a transform runs it travels with that one request over an encrypted connection and is used only to call your provider. It is never written to disk or to a log.</p>
             <p><b className="text-foreground">No tracking.</b> No cookies, no analytics, no ads, no code from other sites.</p>
-            <p><b className="text-foreground">Check it yourself.</b> <a className="text-primary underline" href="https://github.com/MovableObject/concept-transformer" target="_blank" rel="noopener noreferrer">The site's code is public</a>, including the server file that handles keys.</p>
+            <p><b className="text-foreground">Check it yourself.</b> <a className="text-primary underline" href="https://github.com/hyperpseudo/concept-transformer" target="_blank" rel="noopener noreferrer">The site's code is public</a>, including the server file that handles keys.</p>
           </div>
         </DialogContent>
       </Dialog>

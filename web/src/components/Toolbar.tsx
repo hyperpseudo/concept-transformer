@@ -136,7 +136,7 @@ export function Toolbar() {
           <DropdownMenuItem disabled={!count} onSelect={() => setConfirmClear(true)}>Clear the map…</DropdownMenuItem>
           <DropdownMenuSeparator />
           <DropdownMenuItem onSelect={() => setPrivacy(true)}>Privacy</DropdownMenuItem>
-          <DropdownMenuItem asChild><a href="https://github.com/MovableObject/concept-transformer" target="_blank" rel="noopener noreferrer">The site's code</a></DropdownMenuItem>
+          <DropdownMenuItem asChild><a href="https://github.com/hyperpseudo/concept-transformer" target="_blank" rel="noopener noreferrer">The site's code</a></DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
       <AlertDialog open={confirmClear} onOpenChange={setConfirmClear}>

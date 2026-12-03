@@ -75,7 +75,7 @@ function KeyPanel() {
       <p className="text-xs text-muted-foreground">
         Your key is kept in this browser tab only, and forgotten when you close it, unless you tick Remember. Each run sends it
         through this site to the provider for that one request; the site never stores or logs it.{' '}
-        <a className="text-primary underline" href="https://github.com/MovableObject/concept-transformer/blob/main/relay.php" target="_blank" rel="noopener noreferrer">Read the server code</a>.
+        <a className="text-primary underline" href="https://github.com/hyperpseudo/concept-transformer/blob/main/relay.php" target="_blank" rel="noopener noreferrer">Read the server code</a>.
       </p>
     </div>
   )
